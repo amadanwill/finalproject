@@ -67,6 +67,7 @@ a.page:hover {
     padding-left: 40px;
     padding-right: 40px;
     width: auto;
+    height: auto;
 }
 
 #footer {
@@ -103,28 +104,16 @@ li.nav-page {
     margin-bottom: 20px;
 }
 
-.wrap-image {
-    float: left;
-    margin-right: 100px;
-    margin-left: 50px;
-    margin-bottom: 100px;
-    top: 0;
-    left: 100px;
-    height: 400px;
+.featured-image {
+    display: block;
+    margin: auto;
+    width: 100%;
+    cursor: *;
 }
 
-.wrapper, .ribbon {
+.regular-image {
     display: block;
-    height: auto;
+    height: 400px;
+    position: relative;
     margin: auto;
-}
-      
-.wrapper {
-    text-align: end;
-    padding: 10px;
-}
-      
-.ribbon {
-    background-color: #c3d2d7;
-    padding: 40px;
 }
