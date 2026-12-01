@@ -94,6 +94,7 @@ li.nav-page {
     float: left;
     width: 60%;
     float:inline-start;
+    padding: 10px;
 }
 
 .horizontal-line {
