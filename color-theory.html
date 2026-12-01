@@ -11,16 +11,16 @@
     <title>Learn About Interactions of Color</title>
 
     <style>
-      .color-container {
+      #color-container {
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
         padding: 10px;
       }
 
-      .color-container div {
+      #color-container div {
         aspect-ratio: 1/1;
-        padding: 50px;
+        padding: 25px;
         margin: 1px;
         text-align: center;
       }
@@ -45,8 +45,8 @@
 
     <div id="main">
       <div>
-        <h1>Interactions of Color</h1>
-        <br />
+        <h1>Color Theory</h1>
+        <br/>
       </div>
       <div class="page-text">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
@@ -60,19 +60,24 @@
         magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
         consequat.
       </div>
+      <div>
+        <h4>Interactions of Color</h4>
+        <br/>
+      </div>
       <div class="page-text">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
         magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
         consequat.
       </div>
-      <div class="color-container">
-        <div id="box1"><p></p><button onclick="getColor(1)">Generate Color</button>
-        </div>
-        <div id="box2"><p></p><button onclick="getColor(2)">Generate Color</button>
-        </div>
-        <div id="box3"><p></p><button onclick="getColor(3)">Generate Color</button>
-        </div>
-        <div id="box4"><p></p><button onclick="getColor(4)">Generate Color</button>
+      <div class="page-text">
+        Try this color exercise:
+      </div>
+      <div class="page-text">
+        <div id="color-container">
+          <div id="box1"><p></p><button onclick="getColor(1)">Generate Color</button></div>
+          <div id="box2"><p></p><button onclick="getColor(2)">Generate Color</button></div>
+          <div id="box3"><p></p><button onclick="getColor(3)">Generate Color</button></div>
+          <div id="box4"><p></p><button onclick="getColor(4)">Generate Color</button></div>
         </div>
       </div>
     </div>
