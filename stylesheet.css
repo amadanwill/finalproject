@@ -37,9 +37,14 @@ a.page:hover {
 }
 
 #header {
+    float: left;
+    position: sticky;
+    width: 100%;
+}
+
+#title {
     padding: 30px;
     margin: 10px;
-    position: sticky;
     width: 25%;
 }
 
