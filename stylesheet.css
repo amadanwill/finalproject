@@ -91,9 +91,8 @@ li.nav-page {
 }
 
 .page-text {
-    float: left;
+    clear: left;
     width: 60%;
-    float:inline-start;
     padding: 10px;
 }
 
