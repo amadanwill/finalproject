@@ -134,4 +134,9 @@ li.nav-page {
 .icon-image {
     height: 40px;
 }
-    
+
+/* thumbnail-image */
+.thumbnail {
+    width: 400px;
+    height: 518px;
+}
