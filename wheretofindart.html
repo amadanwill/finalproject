@@ -1,202 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<link rel="stylesheet" type="text/css" href="stylesheet.css">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title> See Josef Albers in NYC - Pratt Guide</title>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=0.1">
+    <meta name="description" content="This is an educational website about geometric abstract artist Josef Albers">
+    <meta name="author" content="Trang Do, Elle Giannandrea, Tori Hilshey, Amaya Williams">
 
-        <style>
-            body{
-                max-width: 1400px;
-                line-height: 1.4;
-                margin: 0 auto;
-            }
-          
-            #heading {   
-                font-size: 16px;
-                padding: 25px;
-                text-align: center;
-                margin-bottom: 36px;
-            }
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>See Josef Albers in NYC - Pratt Guide</title>
 
-            #heading p {
-                width: 600px;
-                margin-left: 28%;
-            }
+    <style>
+      #button {
+        text-align: center;
+        padding: 12px 24px;
+        cursor: pointer;
+        font-size: 23px;
+        color: white;
+        border-radius: 10px;
+      }
+      #button a {
+        color: #1a1a1a;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      #button:hover {
+        background-color: black;
+      }
+      #button:hover a {
+        color: #ffb81c;
+      }
+      table {
+        border-collapse: collapse;
+        width: 80%;
+        margin-bottom: 36px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      th {
+        text-align: center;
+        font-style: italic;
+        padding: 14px 16px;
+        font-size: 24px;
+        white-space: nowrap;
+      }
+      tr:hover {
+        background-color: #fffdf5;
+      }
+      td {
+        padding: 8px;
+        text-align: center;
+        border-bottom: 1px solid #ddd;
+        padding: 14px 16px;
+      }
+      td a {
+        color: black;
+        text-decoration: underline;
+        text-decoration-color: #ffb81c;
+      }
+      #reminder {
+        background-color: #ffffff;
+        border-left: 6px solid #ffb81c;
+        padding: 20px 24px;
+        margin-bottom: 24px;
+        border-radius: 20px;
+        margin-top: 2%;
+        font-size: 20px;
+      }
+      .center {
+        text-align: center;
+      }
+    </style>
+  </head>
 
-            
-            #button {
-                text-align:center;
-                padding: 12px 24px;
-                cursor: pointer;
-                font-size: 23px;
-                background-color: white;    
-                color: white;
-                border-radius: 10px; 
-            }
-
-            #button a {
-                color: #1a1a1a;
-                text-decoration: none;
-                font-weight: bold;
-            }
-
-            #button:hover {
-                background-color: black;
-            }
-            
-            #button:hover a {
-                color: #ffb81c;
-            }
-
-            
-            #table-text{
-                font-size: 23px;
-        
-            }
-
-            table  {
-                border-collapse: collapse;
-                width: 100%;
-                font-size: 23px;
-                margin-bottom: 36px;
-            }
-
-            th{
-                
-                text-align: center;
-                font-style: italic;
-                padding: 14px 16px;
-                font-size: 24px;
-                white-space: nowrap;
-            }
-
-            tr:hover {
-                background-color: #fffdf5;
-            }
-            
-    
-            
-            td  {
-                padding: 8px;
-                text-align: center;
-                border-bottom: 1px solid #ddd;
-                padding: 14px 16px;
-                font-size: 20px;
-            }
-            
-            td a {
-            color: black;
-            text-decoration: underline;
-            text-decoration-color: #ffb81c;
-            text-decoration-thickness: 2px; }
-  
-
-            #reminder {
-                background-color: #ffffff;
-                border-left: 6px solid #ffb81c;
-                padding: 20px 24px;
-                margin-bottom: 24px;
-                border-radius: 20px;
-                margin-top: 2%;
-                font-size: 20px;
-            }
-            
-        </style>
-        
-    </head>
-        
-    <body> 
-        <div id="header">
-                <div id="title">
-                <a href="/finalproject"><img src="/finalproject/images/960px-Aa_Albers_Three.svg.webp" height="40px" /></a>
-                <p>a website about geometric abstract painter josef albers</p>
-        </div>
-                
-        <div id="navdiv">
+  <body>
+    <div id="header">
+      <div id="title">
+        <a href="/finalproject"><img src="/finalproject/images/960px-Aa_Albers_Three.svg.webp" alt="Albers 3 A Typography" class="icon-image"></a>
+        <p>a website about geometric abstract painter josef albers</p>
+      </div>
+      <div id="navdiv">
         <ul id="navbar">
           <li class="nav-page"><a href="/finalproject/about-albers" class="page">About Albers</a></li>
           <li class="nav-page"><a href="/finalproject/noteable-works" class="page">Noteable Works</a></li>
           <li class="nav-page"><a href="/finalproject/color-theory" class="page">Color Theory</a></li>
           <li class="nav-page"><a href="/finalproject/wheretofindart" class="page">See An Albers in Person</a></li>
         </ul>
-</div>
-        <div class="main">
-        <div id="heading">
-            <h1><strong>See Albers in NYC — Pratt Student Museum Guide</strong></h1>
-            <p>Through the Student Government Association (SGA), Pratt students are able to receive complimentary general admission to leading museums in New York City. This guide will help you locate Albers’ works across the city and reserve your free student tickets with your valid Pratt ID.</p> 
-            <button id="button"><a href="https://www.pratt.edu/administrative-departments/student-affairs/student-involvement/museum-memberships/" target="_blank">Museum Membership Portal</a></button>
-        </div>   
-
-        <div id="table-text">
-            <p><strong>Partner NYC Museums & Collections</strong></p>
-            <p> Explore participating institutions in New York City housing Josef Albers' works. </p>
+      </div>
+    </div>
+    <div id="main">
+      <h1>See Albers in NYC — Pratt Student Museum Guide</h1>
+      <br>
+      <p>Through the Student Government Association (SGA), Pratt students are able to receive complimentary general admission to leading museums in New York City. This guide will help you locate Albers’ works across the city and reserve your free student tickets with your valid Pratt ID.</p>
+      <div>
+        <br>
+        <div class="center">
+          <button id="button"><a href="https://www.pratt.edu/administrative-departments/student-affairs/student-involvement/museum-memberships/" target="_blank">Museum Membership Portal</a></button>
+          <h2>Partner NYC Museums & Collections</h2>
+          <p> Explore participating institutions in New York City housing Josef Albers' works. </p>
         </div>
-        
         <div>
-            <table>
-                <tr>
-                    <th>Museum Name</th>
-                    <th> Collection Details</th>
-                    <th> Featured Albers Work</th>
-                    <th>On View</th>
-                </tr>
-                <tr>
-                    <td>Brooklyn Museum</td>
-                    <td>Holds 74 works (primarily prints/serigraphs and Homage to the Square painting)</td>
-                    <td><a href="https://www.brooklynmuseum.org/objects/2337" target="_blank">Homage to the Square</a></td>
-                    <td>No</td>
-                </tr>
-                <tr>
-                    <td>Cooper Hewitt</td>
-                    <td>Holds graphic design/album covers and print/color theory editions</td>
-                    <td><a href="https://www.si.edu/object/golden-gate-homage-square-soft-edge-hard-edge%3Achndm_1973-39-107" target="_blank">Golden Gate, Homage to the Square, Soft Edge – Hard Edge</a></td>
-                    <td>No</td>
-                </tr>
-                <tr>
-                    <td>The Guggenheim Museum</td>
-                    <td>Holds multiple paintings, studies (Homage to the Square series), and photographs</td>
-                    <td><a href="https://www.guggenheim.org/artwork/173" target="_blank">Homage to the Square: Apparition</a></td>
-                    <td>No</td>
-                </tr>
-                <tr>
-                    <td>The Whitney Museum of American Art</td>
-                    <td>Holds 123 works (115 prints, 6 paintings, and 2 drawings)</td>
-                    <td><a href="https://whitney.org/collection/works/4079" target="_blank">Homage to the Square: Ascending</a></td>
-                    <td>No</td>
-                </tr>
-                <tr>
-                    <td>MoMA</td>
-                    <td>Holds 243 works (paintings, prints, Bauhaus furniture, glass, and photography)</td>
-                    <td><a href="https://www.moma.org/collection/works/79438" target="_blank">Homage to the Square: Silent Hall</a></td>
-                    <td>Yes</td>
-                </tr>
-            </table>
+          <table>
+            <tr>
+              <th>Museum Name</th>
+              <th> Collection Details</th>
+              <th> Featured Albers Work</th>
+              <th>On View</th>
+            </tr>
+            <tr>
+              <td>Brooklyn Museum</td>
+              <td>Holds 74 works (primarily prints/serigraphs and Homage to the Square painting)</td>
+              <td><a href="https://www.brooklynmuseum.org/objects/2337" target="_blank">Homage to the Square</a></td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Cooper Hewitt</td>
+              <td>Holds graphic design/album covers and print/color theory editions</td>
+              <td><a href="https://www.si.edu/object/golden-gate-homage-square-soft-edge-hard-edge%3Achndm_1973-39-107" target="_blank">Golden Gate, Homage to the Square, Soft Edge – Hard Edge</a></td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>The Guggenheim Museum</td>
+              <td>Holds multiple paintings, studies (Homage to the Square series), and photographs</td>
+              <td><a href="https://www.guggenheim.org/artwork/173" target="_blank">Homage to the Square: Apparition</a></td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>The Whitney Museum of American Art</td>
+              <td>Holds 123 works (115 prints, 6 paintings, and 2 drawings)</td>
+              <td><a href="https://whitney.org/collection/works/4079" target="_blank">Homage to the Square: Ascending</a></td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>MoMA</td>
+              <td>Holds 243 works (paintings, prints, Bauhaus furniture, glass, and photography)</td>
+              <td><a href="https://www.moma.org/collection/works/79438" target="_blank">Homage to the Square: Silent Hall</a></td>
+              <td>Yes</td>
+            </tr>
+          </table>
         </div>
+      </div>
 
-        <div id="reminder">
-            <p><strong>Key Reminders Before Your Visit</strong></p>
-                 <ul>
-                    <li><strong>Use Your Pratt Email:</strong> When reserving tickets online in advance, register using your official @pratt.edu email address.</li>
-                    <li><strong>Valid Pratt ID Required:</strong> Always bring your physical Pratt ID card with a current semester sticker for entry.</li>
-                    <li><strong>General Admission Coverage:</strong> Student memberships cover standard gallery admission; special ticketed exhibitions may carry separate fees.</li>
-                </ul>
-        </div>
-        </div>
+      <div id="reminder">
+        <p><strong>Key Reminders Before Your Visit</strong></p>
+        <ul>
+          <li><strong>Use Your Pratt Email:</strong> When reserving tickets online in advance, register using your official @pratt.edu email address.</li>
+          <li><strong>Valid Pratt ID Required:</strong> Always bring your physical Pratt ID card with a current semester sticker for entry.</li>
+          <li><strong>General Admission Coverage:</strong> Student memberships cover standard gallery admission; special ticketed exhibitions may carry separate fees.</li>
+        </ul>
+      </div>
+    </div>
 
-                     <div id="footer">
-        <div class="horizontal-line"></div>
-              <p class="footer-content">© 2026 –– Trang Do, Elle Giannandrea, Tori Hilshey, Amaya Williams.</p>
-              <p class="footer-content">
-                This website was created as a final assignment for INFO 654 Information Technologies, a course at the Pratt
-                Institute. "About Albers" authored by Amaya Williams.
-              </p>
+    <div id="footer">
+      <div class="horizontal-line"></div>
+      <p class="footer-content">© 2026 –– Trang Do, Elle Giannandrea, Tori Hilshey, Amaya Williams.</p>
+      <p class="footer-content">
+        This website was created as a final assignment for INFO 654 Information Technologies, a course at the Pratt
+        Institute. "Where to Find Art" authored by Trang Do.
+      </p>
       <p class="footer-content">
         <a href="https://www.pratt.edu/" class="text">Pratt Website</a> /
         <a href="/finalproject/abouttheauthors" class="text">About the Authors </a>
       </p>
     </div>
-    
-    </body>
+  </body>
 </html>
