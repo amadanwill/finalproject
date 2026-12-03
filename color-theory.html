@@ -1,15 +1,14 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=0.1">
     <meta name="description" content="This is an educational website about geometric abstract artist Josef Albers">
-    <meta name="author" content="TD, EG, TH, AW">
+    <meta name="author" content="Trang Do, Elle Giannandrea, Tori Hilshey, Amaya Williams">
 
     <link rel="stylesheet" href="stylesheet.css">
     <link rel="icon" type="image/x-icon" href="/finalproject/images/Albers_color_model.png">
     <title>Learn About Interactions of Color</title>
-
     <style>
       #color-container {
         display: flex;
@@ -17,7 +16,6 @@
         justify-content: center;
         padding: 10px;
       }
-
       #color-container div {
         aspect-ratio: 1/1;
         padding: 25px;
@@ -30,7 +28,7 @@
   <body>
     <div id="header">
       <div id="title">
-        <a href="/finalproject"><img src="/finalproject/images/960px-Aa_Albers_Three.svg.webp" class="icon-image"></a>
+        <a href="/finalproject"><img src="/finalproject/images/960px-Aa_Albers_Three.svg.webp" alt="Albers 3 A Typography" class="icon-image"></a>
         <p>a website about geometric abstract painter josef albers</p>
       </div>
       <div id="navdiv">
@@ -46,7 +44,7 @@
     <div id="main">
       <div>
         <h1>Color Theory</h1>
-        <br/>
+        <br>
       </div>
       <div class="page-text">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
@@ -73,25 +71,32 @@
       </div>
       <div class="page-text">
         <div id="color-container">
-          <div id="box1"><p></p><button onclick="getColor(1)">Generate Color</button></div>
-          <div id="box2"><p></p><button onclick="getColor(2)">Generate Color</button></div>
-          <div id="box3"><p></p><button onclick="getColor(3)">Generate Color</button></div>
-          <div id="box4"><p></p><button onclick="getColor(4)">Generate Color</button></div>
+          <div id="box1">
+            <p></p><button onclick="getColor(1)">Generate Color</button>
+          </div>
+          <div id="box2">
+            <p></p><button onclick="getColor(2)">Generate Color</button>
+          </div>
+          <div id="box3">
+            <p></p><button onclick="getColor(3)">Generate Color</button>
+          </div>
+          <div id="box4">
+            <p></p><button onclick="getColor(4)">Generate Color</button>
+          </div>
         </div>
       </div>
     </div>
 
     <div>
-    <a href="/Users/torihilshey/Documents/Pratt IXD/Fall 2026/Information Technologies INFO-654/finalproject/homagetothesquare.pdf" download="homagetothesquare.pdf">
-      <img class="thumbnail" src="/Users/torihilshey/Documents/Pratt IXD/Fall 2026/Information Technologies INFO-654/finalproject/homagetothesquare.png" alt="Artwork – click to download PDF">
-    </a>
+      <a href="/Users/torihilshey/Documents/Pratt IXD/Fall 2026/Information Technologies INFO-654/finalproject/homagetothesquare.pdf" download="homagetothesquare.pdf">
+        <img class="thumbnail" src="/Users/torihilshey/Documents/Pratt IXD/Fall 2026/Information Technologies INFO-654/finalproject/homagetothesquare.png" alt="Artwork – click to download PDF">
+      </a>
     </div>
-    
+
     <script>
       function getColor(number) {
         let symbols = "0123456789ABCDEF";
         let color = "#";
-
         for (let i = 0; i < 6; i++) {
           color += symbols[Math.floor(Math.random() * 16)];
         }
