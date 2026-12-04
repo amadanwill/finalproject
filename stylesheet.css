@@ -147,10 +147,9 @@ li.nav-page {
   font-weight: bold;
 }
 
-.biblio
+.biblio {
 float: inline-start;
 text-align: justify;
-color: #c1c1b5;
 opacity: 80%;
 width: 60%;
 }
