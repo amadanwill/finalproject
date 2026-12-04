@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=0.1">
+    <meta name="description" content="This is an educational website about geometric abstract artist Josef Albers">
+    <meta name="author" content="Trang Do, Elle Giannandrea, Tori Hilshey, Amaya Williams">
+
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josef Albers - Wider Collection</title>
+
+    <style>
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+
+      th,
+      td {
+        padding: 8px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+      }
+
+      ul.breadcrumb {
+        list-style: none;
+      }
+
+      ul.breadcrumb li {
+        display: inline;
+      }
+
+      ul.breadcrumb li+li:before {
+        padding: 1px;
+        content: "/\00a0";
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="header">
+      <div id="title">
+        <a href="/finalproject"><img src="/finalproject/images/960px-Aa_Albers_Three.svg.webp" alt="Albers 3 A Typography" class="icon-image"></a>
+        <p>a website about geometric abstract painter josef albers</p>
+      </div>
+      <div id="navdiv">
+        <ul id="navbar">
+          <li class="nav-page"><a href="/finalproject/about-albers" class="page">About Albers</a></li>
+          <li class="nav-page"><a href="/finalproject/noteable-works" class="page">Noteable Works</a></li>
+          <li class="nav-page"><a href="/finalproject/color-theory" class="page">Color Theory</a></li>
+          <li class="nav-page"><a href="/finalproject/wheretofindart" class="page">See An Albers in Person</a></li>
+        </ul>
+      </div>
+    </div>
+    <div id="main">
+      <ul class="breadcrumb">
+        <li><a href="">Pratt Museum Guide</a></li>
+        <li class="highlight">Wider Collection</li>
+      </ul>
+      <h1>Wider Collection</h1>
+      <p>If you’re not in New York City, or would like to see a painting beyond what is available, consult this list of the wider collection of Josef Albers paintings and their location (data provided by the Wiki Search API). Note that while student discounts may apply, you should consult each museum’s individual policy.</p>
+      <br>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Painting Title</th>
+            <th>Location</th>
+            <th>Painted</th>
+          </tr>
+        </thead>
+        <tbody id="paintings"></tbody>
+      </table>
+
+      <script>
+        const query = `
+SELECT ?painting ?paintingLabel ?locationLabel ?collectionLabel ?inception
+WHERE {
+    ?painting wdt:P170 wd:Q170071;
+          wdt:P31 wd:Q3305213.
+
+    OPTIONAL { ?painting wdt:P276 ?location. }
+    OPTIONAL { ?painting wdt:P195 ?collection. }
+    OPTIONAL { ?painting wdt:P571 ?inception. }
+
+    SERVICE wikibase:label {
+        bd:serviceParam wikibase:language "en".
+    }
+}
+ORDER BY ?paintingLabel
+`;
+        const url = "https://query.wikidata.org/sparql?query=" +
+          encodeURIComponent(query) +
+          "&format=json";
+        fetch(url)
+          .then(response => response.json())
+          .then(data => {
+            const paintings = data.results.bindings;
+            const table = document.getElementById("paintings");
+            paintings.forEach(item => {
+              const title = item.paintingLabel.value;
+              const link = item.painting.value;
+              const collection = item.collectionLabel ?
+                item.collectionLabel.value : "";
+              const location = item.location ?
+                item.location.value : "";
+              const inception = item.inception ?
+                item.inception.value.substring(0, 4) : "";
+              table.innerHTML += `
+                <tr>
+                    <td><a href="${link}">${title}</a></td>
+                    <td>${collection}</td>
+                    <td>${inception}</td>
+                </tr>
+            `;
+            });
+          });
+      </script>
+    </div>
+
+    <div id="footer">
+      <div class="horizontal-line"></div>
+      <p class="footer-content">© 2026 –– Trang Do, Elle Giannandrea, Tori Hilshey, Amaya Williams.</p>
+      <p class="footer-content">
+        This website was created as a final assignment for INFO 654 Information Technologies, a course at the Pratt
+        Institute. "See An Albers in Person –> Wider Collection" authored by Amaya Williams.
+      </p>
+      <p class="footer-content">
+        <a href="https://www.pratt.edu/" class="text">Pratt Website</a> /
+        <a href="/finalproject/abouttheauthors" class="text">About the Authors </a>
+      </p>
+    </div>
+
+  </body>
+</html>
