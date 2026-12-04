@@ -14,15 +14,54 @@
       .ribbon {
         display: block;
         height: auto;
-        margin: auto;
+        margin: 20px;
       }
+
       .wrapper {
         text-align: end;
         padding: 10px;
       }
+
       .ribbon {
         background-color: #c3d2d7;
         padding: 40px;
+      }
+
+      .wrapper-gallery {
+        display: grid;
+        grid-template-columns: auto auto auto;
+        justify-content: center;
+        width: 100%;
+        height: auto;
+        margin: 0px;
+        padding-top: 10px;
+      }
+
+      .wrapper-gallery-container {
+        height: auto;
+        width: auto;
+        margin: 10px;
+        align-content: center;
+      }
+
+      .wrapper-gallery-container img {
+        display: block;
+        object-fit: cover;
+        width: 300px;
+        height: 300px;
+      }
+
+      #quote {
+        float: left;
+        text-align: justify;
+        width: 40%;
+        height: auto;
+      }
+
+      #tag {
+        clear: left;
+        margin: 0;
+        padding: 0;
       }
     </style>
   </head>
@@ -44,26 +83,62 @@
     </div>
     <div id="main">
       <div class="wrapper">
-        <h1>[blurb about albers] Lorem ipsum dolor sit amet, consectetur adipiscing elit,</h1>
-        <p>[abbreved bio] Lorem ipsum dolor sit amet, consectetur adipiscing elit. <a href="/finalproject/about-albers">Continue reading...</a></p>
+        <h1>
+          Artist, designer, photographer, educator –– <span class="highlight">Josef Albers</span> is
+          remembered for his work as an abstract painter and theorist.
+        </h1>
+        <p>
+          Josef Albers was born in March 1888 to a family of craftsmen in the coal-mining city of Bottrop,
+          Germany. As a young man, he attended the Teachers College...
+          <a href="/finalproject/about-albers">Continue reading</a>
+        </p>
       </div>
+      <img src="images/American-JosefAlbers-April%201965.jpg" alt="Josef Albers teaching" class="featured-image">
       <div class="ribbon">
-        <h2>Did you know Pratt students can receive free or discounted tickets to museums across New York City? <a href="/finalproject/wheretofindart.html">Click here to find out more.</a></h2>
+        <h2>
+          Did you know Pratt students can receive free or discounted museum tickets across New York City? <a href="/finalproject/wheretofindart.html">Click here to find out more.</a>
+        </h2>
       </div>
       <div class="wrapper">
-        <!--FEATURE NOTEABLE WORKS-->
+        <div class="wrapper-gallery">
+          <div class="wrapper-gallery-container">
+            <img src="images/Albers-GlassassemblageGrid-1922.jpg" alt="Found pieces of glass and bottle fragments are cut and attached to a wire frame.">
+          </div>
+          <div class="wrapper-gallery-container">
+            <img src="images/Albers-Armchair-1929.jpg" alt="Bent wood, spring upholstery, steel. Chair sculpture.">
+          </div>
+          <div class="wrapper-gallery-container">
+            <img src="images/Albers-StudyHomageSquare-1957-1.jpg" alt="Study for Homage to the Square: Impulse; Yellow, Orange, and Red.">
+          </div>
+          <div class="wrapper-gallery-container">
+            <img src="images/Bayer-TypographyBauhaus19191928-1938.jpg" alt="Page showing examples of Bauhaus typography">
+          </div>
+          <div class="wrapper-gallery-container">
+            <img src="images/Albers-ColoredWindowRed-1923.jpg" alt="Colored Window in Red; Staatliches Bauhaus Weimer 1919-1923 (larger entity)">
+          </div>
+          <div class="wrapper-gallery-container">
+            <img src="images/Albers-Seclusion-1942.jpg" alt="Albers 'Seclusion' Lithograph">
+          </div>
+        </div>
       </div>
       <div class="wrapper">
-        <h2>“Every perception of colour is an illusion...we do not see colours as they really are. In our perception they alter one another.”</h2>
-        <h2>― Joseph Albers</h2>
-        <p>[Blurb about color theory.] <a href="/finalproject/color-theory">Continue reading...</a></p>
+        <h1>Albers' artistic portfolio spans decades and mediums.</h1>
+        <p>[Important works page excerpt]... <a href="/finalproject/about-albers">Continue reading</a></p>
       </div>
+      <div class="wrapper">
+        <h2 id="quote">
+          Every perception of colour is an illusion...we do not see colours as they really are. In our
+          perception they alter one another.<br>
+          –– Josef Albers
+        </h2>
+      </div>
+      <p id="tag">[Blurb about color theory.]... <a href="/finalproject/color-theory">Continue reading</a></p>
     </div>
     <div id="footer">
       <div class="horizontal-line"></div>
       <p class="footer-content">© 2026 –– Trang Do, Elle Giannandrea, Tori Hilshey, Amaya Williams.</p>
       <p class="footer-content">
-        This website was created as a final assignment for INFO 654 Information Technologies, a course at the Pratt Institute.
+        This website was created as a final assignment for INFO 654 Information Technologies, a course at the Pratt Institute. Homepage authored by Amaya Williams with text from Elle Giannandrea and Tori Hilshey.
       </p>
       <p class="footer-content">
         <a href="https://www.pratt.edu/" class="text">Pratt Website</a> /
