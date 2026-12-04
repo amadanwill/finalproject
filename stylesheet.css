@@ -1,124 +1,165 @@
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
 }
+
 h1 {
-    font-size: 40px;
-    font-weight: lighter;
+  font-size: 40px;
+  font-weight: lighter;
 }
+
 h2 {
-    font-size: 35px;
+  font-size: 35px;
 }
+
 h3 {
-    font-size: 30px;
-    text-decoration: underline;
+  font-size: 30px;
+  text-decoration: underline;
 }
+
 h4 {
-    font-size: 20px;
-    font-weight: lighter;
-    font-style: italic;
+  font-size: 20px;
+  font-weight: lighter;
+  font-style: italic;
 }
+
 a {
-    color: black;
-    font-weight: bold;
-    cursor: *;
+  color: black;
+  font-weight: bold;
+  cursor: *;
 }
+
 a.page {
-    text-decoration: none;
-    color: black;
+  text-decoration: none;
+  color: black;
 }
+
 a.page:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
+
 ::selection {
-    background: #f5c109;
+  background: #f5c109;
 }
+
 #header {
-    float: left;
-    position: sticky;
-    width: 100%;
+  float: left;
+  position: sticky;
+  width: 100%;
 }
+
 #title {
-    padding: 30px;
-    margin: 10px;
-    width: 25%;
+  padding: 30px;
+  margin: 10px;
+  width: 25%;
 }
+
 #navdiv {
-    float: inline-end;
-    position: static;
-    padding: 10px;
-    width: auto;
-    font-size: 18px;
-    font-weight: bold;
+  float: inline-end;
+  position: static;
+  padding: 10px;
+  width: auto;
+  font-size: 18px;
+  font-weight: bold;
 }
+
 #navbar {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-    position: sticky;
-    float: inline-end;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  position: sticky;
+  float: inline-end;
 }
+
 #main {
-    float: left;
-    margin: 10px;
-    padding-left: 40px;
-    padding-right: 40px;
-    width: auto;
-    height: auto;
+  float: left;
+  margin: 10px;
+  padding-left: 40px;
+  padding-right: 40px;
+  width: auto;
+  height: auto;
 }
+
 #footer {
-    clear: left;
-    margin: 10px;
-    padding: 20px;
+  clear: left;
+  margin: 10px;
+  padding: 20px;
 }
+
 li.nav-page {
-    display: block;
-    float: left;
-    padding: 14px 16px;
-    margin: 10px;
-    text-align: center;
-    text-decoration: none;
-    background-color: #f0ebe7;
+  display: block;
+  float: left;
+  padding: 14px 16px;
+  margin: 10px;
+  text-align: center;
+  text-decoration: none;
+  background-color: #f0ebe7;
 }
+
 .footer-content {
-    width: 70%;
-    font-size: 12px;
+  width: 70%;
+  font-size: 12px;
 }
+
 .page-text {
-    clear: left;
-    width: 60%;
-    padding: 10px;
+  clear: left;
+  width: 60%;
+  padding: 10px;
 }
+
 .horizontal-line {
-    clear: left;
-    width: 100%;
-    height: 1px;
-    background-color: black;
-    margin-top: 20px;
-    margin-bottom: 20px;
+  clear: left;
+  width: 100%;
+  height: 1px;
+  background-color: black;
+  margin-top: 20px;
+  margin-bottom: 20px;
 }
+
 .featured-image {
-    display: block;
-    margin: auto;
-    width: 100%;
-    cursor: *;
+  display: block;
+  margin: auto;
+  width: 100%;
+  cursor: *;
 }
+
 .regular-image {
-    display: block;
-    height: 400px;
-    position: relative;
-    margin: auto;
+  display: block;
+  height: 400px;
+  position: relative;
+  margin: auto;
 }
+
+/* website logo height */
 .icon-image {
-    height: 40px;
+  height: 40px;
 }
+
 /* thumbnail-image */
 .thumbnail {
-    width: 400px;
-    height: 518px;
+  width: 400px;
+  height: 518px;
 }
+
 .highlight {
-        background-color: #f5c109;
-        font-weight: bold;
-      }
+  background-color: #f5c109;
+  font-weight: bold;
+}
+
+.biblio
+float: inline-start;
+text-align: justify;
+color: #c1c1b5;
+opacity: 80%;
+width: 60%;
+}
+
+.sources {
+  list-style-type: none;
+}
+
+.sources li,
+ol li {
+  margin-bottom: 5px;
+}
