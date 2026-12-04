@@ -2,58 +2,47 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 15px;
 }
-
 h1 {
     font-size: 40px;
     font-weight: lighter;
 }
-
 h2 {
     font-size: 35px;
 }
-
 h3 {
     font-size: 30px;
     text-decoration: underline;
 }
-
 h4 {
     font-size: 20px;
     font-weight: lighter;
     font-style: italic;
 }
-
 a {
     color: black;
     font-weight: bold;
     cursor: *;
 }
-
 a.page {
     text-decoration: none;
     color: black;
 }
-
 a.page:hover {
     text-decoration: underline;
 }
-
 ::selection {
     background: #f5c109;
 }
-
 #header {
     float: left;
     position: sticky;
     width: 100%;
 }
-
 #title {
     padding: 30px;
     margin: 10px;
     width: 25%;
 }
-
 #navdiv {
     float: inline-end;
     position: static;
@@ -62,7 +51,6 @@ a.page:hover {
     font-size: 18px;
     font-weight: bold;
 }
-
 #navbar {
     list-style-type: none;
     margin: 0;
@@ -71,7 +59,6 @@ a.page:hover {
     position: sticky;
     float: inline-end;
 }
-
 #main {
     float: left;
     margin: 10px;
@@ -80,13 +67,11 @@ a.page:hover {
     width: auto;
     height: auto;
 }
-
 #footer {
     clear: left;
     margin: 10px;
     padding: 20px;
 }
-
 li.nav-page {
     display: block;
     float: left;
@@ -96,18 +81,15 @@ li.nav-page {
     text-decoration: none;
     background-color: #f0ebe7;
 }
-
 .footer-content {
     width: 70%;
     font-size: 12px;
 }
-
 .page-text {
     clear: left;
     width: 60%;
     padding: 10px;
 }
-
 .horizontal-line {
     clear: left;
     width: 100%;
@@ -116,27 +98,27 @@ li.nav-page {
     margin-top: 20px;
     margin-bottom: 20px;
 }
-
 .featured-image {
     display: block;
     margin: auto;
     width: 100%;
     cursor: *;
 }
-
 .regular-image {
     display: block;
     height: 400px;
     position: relative;
     margin: auto;
 }
-
 .icon-image {
     height: 40px;
 }
-
 /* thumbnail-image */
 .thumbnail {
     width: 400px;
     height: 518px;
 }
+.highlight {
+        background-color: #f5c109;
+        font-weight: bold;
+      }
