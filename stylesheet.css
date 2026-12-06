@@ -163,6 +163,18 @@ ol li {
   margin-bottom: 5px;
 }
 
+.grid-container {
+  float:left;
+    display: grid;
+  /*grid-template-columns: repeat(4, 1fr);*/
+  grid-template-columns: auto auto auto auto;
+  grid-template-rows: 200px 1fr;
+  width: 100%;
+  justify-content: center;
+  gap: 40px;
+  padding-top: 30px;
+}
+
 ul.breadcrumb {
   list-style: none;
 }
