@@ -173,5 +173,5 @@ ul.breadcrumb li {
 
 ul.breadcrumb li+li:before {
   padding: 1px;
-  content: "/\00a0";
+  content: "/";
 }
