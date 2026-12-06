@@ -147,6 +147,7 @@ li.nav-page {
   font-weight: bold;
 }
 
+/* sources tags */
 .biblio {
   float: inline-start;
   text-align: justify;
@@ -186,7 +187,6 @@ ol li {
 }
 
 /* importantworks-layout */
-
 .plain-section {
     width: 90%;
     clear: left;
@@ -194,6 +194,7 @@ ol li {
     border-style: none;
     }
 
+/* wheretofindart breadcrumb */
 ul.breadcrumb {
   list-style: none;
 }
@@ -204,5 +205,5 @@ ul.breadcrumb li {
 
 ul.breadcrumb li+li:before {
   padding: 1px;
-  content: "/";
+  content: "/ ";
 }
