@@ -163,6 +163,12 @@ ol li {
   margin-bottom: 5px;
 }
 
+/* importantworks */
+.heading {
+  display: grid;
+  justify-items: center;
+}
+
 .grid-container {
   float:left;
     display: grid;
@@ -174,6 +180,19 @@ ol li {
   gap: 40px;
   padding-top: 30px;
 }
+
+.grid-item {
+  border: 5px solid hsl(205, 14%, 83%);
+}
+
+/* importantworks-layout */
+
+.plain-section {
+    width: 90%;
+    clear: left;
+    padding: 10px;
+    border-style: none;
+    }
 
 ul.breadcrumb {
   list-style: none;
