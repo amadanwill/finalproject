@@ -148,10 +148,10 @@ li.nav-page {
 }
 
 .biblio {
-float: inline-start;
-text-align: justify;
-opacity: 80%;
-width: 60%;
+  float: inline-start;
+  text-align: justify;
+  opacity: 80%;
+  width: 60%;
 }
 
 .sources {
@@ -161,4 +161,17 @@ width: 60%;
 .sources li,
 ol li {
   margin-bottom: 5px;
+}
+
+ul.breadcrumb {
+  list-style: none;
+}
+
+ul.breadcrumb li {
+  display: inline;
+}
+
+ul.breadcrumb li+li:before {
+  padding: 1px;
+  content: "/\00a0";
 }
