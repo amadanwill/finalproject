@@ -174,7 +174,7 @@ ol li {
     display: grid;
   /*grid-template-columns: repeat(4, 1fr);*/
   grid-template-columns: auto auto auto auto;
-  grid-template-rows: 200px 1fr;
+  grid-template-rows: 280px 1fr;
   width: 100%;
   justify-content: center;
   gap: 40px;
