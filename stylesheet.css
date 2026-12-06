@@ -179,7 +179,7 @@ ol li {
   justify-content: center;
   gap: 40px;
   padding-top: 30px;
-  padding-bottom: 50px;
+  padding-bottom: 3px;
 }
 
 .grid-item {
